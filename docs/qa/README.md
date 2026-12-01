@@ -11,7 +11,7 @@ npx playwright install chromium
 python -m http.server 4173 --directory clon
 ```
 
-Los scripts usan `http://127.0.0.1:4173/html/` por defecto. Para usar otro puerto:
+Los scripts usan `http://127.0.0.1:4173` y abren las páginas bajo `/html/`. Para usar otro puerto:
 
 ```powershell
 $env:KAIRO_URL = "http://127.0.0.1:5000"
