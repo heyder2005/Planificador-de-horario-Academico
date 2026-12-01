@@ -1,3 +1,4 @@
+﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 const fs = require("fs");
 const os = require("os");
@@ -67,7 +68,7 @@ function parseICS(text) {
   result.eventoCreado = await page.getByText("Prueba QA Kairo").count();
 
   // Buscador
-  await page.locator("#search").fill("Física");
+  await page.locator("#search").fill("FÃ­sica");
   await page.waitForTimeout(250);
   result.estadoBusqueda = (await page.locator("#searchStatus").textContent()).trim();
   result.eventosBusqueda = await page.locator(".week-event, .agenda-event").count();

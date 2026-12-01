@@ -1,3 +1,4 @@
+﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 
 const base = process.env.KAIRO_URL || "http://127.0.0.1:4173";
