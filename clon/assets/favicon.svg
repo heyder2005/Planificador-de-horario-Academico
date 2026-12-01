@@ -1,3 +1,12 @@
+<!-- ============================================================
+     ARCHIVO:    clon/assets/favicon.svg
+     FUNCIÓN:    Icono de la pestaña del navegador para Kairo.
+     CONTIENE:   Cuadrado índigo redondeado, tres líneas blancas y un
+                 punto teal; reproduce la marca del logo.
+     ASIGNACIÓN: Recurso compartido por las tres pantallas (H1.2).
+     EJECUTA:    Se carga con <link rel="icon"> en cada HTML; no tiene
+                 lógica ni interactividad.
+     ============================================================ -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="16" fill="#4f46e5" />
   <path d="M18 20h28M18 32h18M18 44h12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" />

@@ -1,7 +1,18 @@
 /* ============================================================
-   Kairo · Planificador académico
-   Lógica de la recreación: semana, mes, detalle, choques y .ics.
-   JavaScript puro, sin dependencias.
+   ARCHIVO:    clon/js/main.js
+   FUNCIÓN:    Lógica única de la recreación: datos de demostración,
+               renderizado de semana/mes/detalle, detección de choques,
+               búsqueda, creación de eventos y exportación .ics.
+   CONTIENE:   constante EVENTS, helpers de fechas y horas, renderWeek(),
+               renderMonth(), renderDetail(), findConflicts(),
+               updateConflictBox(), setupModal(), setupSearch(),
+               setupSidebar(), downloadICS() e init().
+   ASIGNACIÓN: Script compartido por las tres pantallas del Sprint 1 (H1.2).
+               Lee body[data-page] y el parámetro ?event= para decidir qué
+               renderizar; no requiere frameworks ni dependencias.
+   EJECUTA:    Se carga con <script src> al final de cada HTML. Es una IIFE
+               que llama a init() al terminar el DOM; init() conecta los
+               eventos y ejecuta la vista correspondiente a data-page.
    ============================================================ */
 
 (() => {

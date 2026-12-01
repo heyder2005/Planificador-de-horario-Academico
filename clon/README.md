@@ -13,6 +13,17 @@ clon/
   assets/     Iconos y recursos
 ```
 
+## Ficha de archivos
+
+| Archivo | Función | Asignación | Qué ejecuta |
+| --- | --- | --- | --- |
+| `html/index.html` | Vista semanal | Pantalla de entrada (`data-page="semana"`) | Carga CSS y JS; `renderWeek()` |
+| `html/listado.html` | Vista mensual y agenda | Pantalla de mes (`data-page="mes"`) | Carga CSS y JS; `renderMonth()` |
+| `html/detalle.html` | Detalle de un evento | Pantalla de detalle (`data-page="detalle"`) | Lee `?event=`; `renderDetail()` |
+| `css/styles.css` | Sistema visual completo | Las tres pantallas | Estilos, layout y responsive |
+| `js/main.js` | Datos, render, choques e `.ics` | Las tres pantallas | `init()` y la vista de `data-page` |
+| `assets/favicon.svg` | Icono de la pestaña | Las tres pantallas | Solo recurso visual |
+
 ## Pantallas
 
 | Pantalla | Archivo |
