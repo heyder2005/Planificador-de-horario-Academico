@@ -191,7 +191,7 @@ el logo y en los colores de los calendarios, no en la estructura.
   no el estado del calendario.
 - Esto es una buena decisión de diseño: una URL puede compartirse, recargarse y
   marcarse como favorita sin perder la vista. La recreación usa el mismo principio para
-  el evento seleccionado (`detalle.html?event=parcial-calculo`).
+  el evento seleccionado (`html/detalle.html?event=parcial-calculo`).
 
 ![Evidencia de URL, localStorage y cookies](img/hallazgo-11-estado.png)
 

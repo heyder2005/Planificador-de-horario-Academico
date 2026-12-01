@@ -17,7 +17,10 @@ temporales ni de rutas de la computadora.
 
 | Archivo o carpeta | Qué contiene |
 | --- | --- |
-| `clon/` | Recreación funcional de Kairo: semana, mes y detalle |
+| `clon/html/` | Recreación funcional de Kairo: semana, mes y detalle |
+| `clon/css/` | Hoja de estilos de la recreación |
+| `clon/js/` | Lógica de la recreación |
+| `clon/assets/` | Iconos y recursos |
 | `docs/PRD.md` | Producto, usuarios, alcance, requisitos y modelo de datos |
 | `docs/ingenieria-inversa.md` | Estudio de Google Calendar con 11 hallazgos |
 | `docs/lighthouse-clon.md` | Comparación de Lighthouse y comprobaciones |
@@ -32,7 +35,7 @@ temporales ni de rutas de la computadora.
 python -m http.server 4173 --directory clon
 ```
 
-Abre <http://localhost:4173> y prueba:
+Abre <http://localhost:4173/html/> y prueba:
 
 1. La vista semanal y el aviso de choque del jueves 3 de diciembre.
 2. El detalle del parcial de Cálculo III.

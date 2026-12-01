@@ -50,9 +50,10 @@
   };
 
   /* ------------------------------------------------------------
-     Datos de demostración: contexto venezolano, UCV, semestre 2026-II
+     Datos de demostración: contexto venezolano, UNEFA, semestre 2026-II
      ------------------------------------------------------------ */
 
+  /*Materias*/
   const EVENTS = [
     // Semana del 30 nov al 6 dic 2026
     {
@@ -398,7 +399,7 @@
       subject: "Programación II",
       section: "Sección 01",
       teacher: "Prof. María Salazar",
-      room: "Campus virtual UCV",
+      room: "Campus virtual UNEFA",
       date: "2026-12-11",
       allDay: true,
       type: "delivery",
@@ -426,7 +427,7 @@
     {
       id: "fin-clases",
       title: "Fin de clases del semestre",
-      subject: "UCV",
+      subject: "UNEFA",
       section: "Semestre 2026-II",
       teacher: "",
       room: "Ciudad Universitaria",
@@ -441,7 +442,7 @@
     {
       id: "inicio-examenes",
       title: "Inicio de exámenes finales",
-      subject: "UCV",
+      subject: "UNEFA",
       section: "Semestre 2026-II",
       teacher: "",
       room: "Ciudad Universitaria",
@@ -902,8 +903,8 @@
           .sort((a, b) => toMinutes(a.start || "00:00") - toMinutes(b.start || "00:00"));
         const items = dayEvents.length
           ? dayEvents
-              .map(
-                (event) => `<button class="agenda-event" type="button" data-event-id="${event.id}" style="${colorVars(event)}">
+            .map(
+              (event) => `<button class="agenda-event" type="button" data-event-id="${event.id}" style="${colorVars(event)}">
                   <time datetime="${key}T${event.start || "00:00"}">${event.allDay ? "Todo el día" : event.start}</time>
                   <span class="bar" aria-hidden="true"></span>
                   <span>
@@ -911,8 +912,8 @@
                     <small>${event.allDay ? "Entrega" : `${event.end} · ${escapeHTML(event.room)}`}</small>
                   </span>
                 </button>`,
-              )
-              .join("")
+            )
+            .join("")
           : `<p class="agenda-empty">Sin eventos. Buen momento para adelantar materia.</p>`;
         return `<div class="agenda-day">
           <div class="agenda-day-head">
@@ -1040,14 +1041,14 @@
               <h3>${escapeHTML(formatDateLong(date))}</h3>
               <div class="month-list-events">
                 ${dayEvents
-                  .map(
-                    (event) => `<button class="month-list-event" type="button" data-event-id="${event.id}" style="${colorVars(event)}">
+                .map(
+                  (event) => `<button class="month-list-event" type="button" data-event-id="${event.id}" style="${colorVars(event)}">
                       <span class="dot" aria-hidden="true"></span>
                       <span>${escapeHTML(event.title)}</span>
                       <small>${event.allDay ? "Todo el día" : event.start}</small>
                     </button>`,
-                  )
-                  .join("")}
+                )
+                .join("")}
               </div>
             </div>`;
           })
@@ -1060,8 +1061,8 @@
       const events = monthEvents();
       agenda.innerHTML = events.length
         ? events
-            .map(
-              (event) => `<button class="agenda-event" type="button" data-event-id="${event.id}" style="${colorVars(event)}">
+          .map(
+            (event) => `<button class="agenda-event" type="button" data-event-id="${event.id}" style="${colorVars(event)}">
                 <time datetime="${event.date}T${event.start || "00:00"}">${event.allDay ? "Todo el día" : event.start}</time>
                 <span class="bar" aria-hidden="true"></span>
                 <span>
@@ -1069,8 +1070,8 @@
                   <small>${escapeHTML(formatDateShort(parseDateKey(event.date)))} · ${escapeHTML(event.room)}</small>
                 </span>
               </button>`,
-            )
-            .join("")
+          )
+          .join("")
         : `<p class="agenda-empty">No hay eventos este mes.</p>`;
     }
 

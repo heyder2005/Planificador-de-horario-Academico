@@ -7,7 +7,7 @@
 ## Antes de grabar
 
 1. Abre Edge y pon el zoom al **100 %** (`Ctrl` + `0`).
-2. Abre `docs/img/original-semana.jpeg` en una ventana y `clon/index.html` en otra.
+2. Abre `docs/img/original-semana.jpeg` en una ventana y `clon/html/index.html` en otra.
 3. Acomoda las ventanas **lado a lado**: original a la izquierda, Kairo a la derecha.
 4. Prueba el micrófono con Xbox Game Bar: `Win` + `G` → widget **Audio** → micrófono
    activado y medidor que se mueve al hablar. Graba 10 segundos y escúchate.
@@ -46,7 +46,7 @@
 
 - Repositorio: <https://github.com/heyder2005/Planificador-de-horario-Academico>
 - Release: <https://github.com/heyder2005/Planificador-de-horario-Academico/releases/tag/v0.1.0>
-- Recreación: `clon/index.html`
+- Recreación: `clon/html/index.html`
 - PRD: `docs/PRD.md`
 - Ingeniería inversa: `docs/ingenieria-inversa.md`
 - Lighthouse: `docs/lighthouse-clon.md`

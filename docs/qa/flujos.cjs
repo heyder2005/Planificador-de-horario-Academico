@@ -37,7 +37,7 @@ function parseICS(text) {
   const result = {};
 
   // Semana -> detalle con choque
-  await page.goto(`${base}/index.html`, { waitUntil: "networkidle" });
+  await page.goto(`${base}/html/index.html`, { waitUntil: "networkidle" });
   result.tituloSemana = await page.title();
   result.eventosSemana = await page.locator("[data-event-id]").count();
   await page.locator('[data-event-id="parcial-calculo"]').first().click();
@@ -54,7 +54,7 @@ function parseICS(text) {
   result.icsDetalle = parseICS(fs.readFileSync(detailFile, "utf8"));
 
   // Modal para crear evento
-  await page.goto(`${base}/index.html`, { waitUntil: "networkidle" });
+  await page.goto(`${base}/html/index.html`, { waitUntil: "networkidle" });
   await page.locator("[data-open-modal]").first().click();
   await page.locator("#newTitle").fill("Prueba QA Kairo");
   await page.locator("#newSubject").fill("Laboratorio de Pruebas");
@@ -84,7 +84,7 @@ function parseICS(text) {
   result.icsSemana = parseICS(fs.readFileSync(weekFile, "utf8"));
 
   // Mes
-  await page.goto(`${base}/listado.html`, { waitUntil: "networkidle" });
+  await page.goto(`${base}/html/listado.html`, { waitUntil: "networkidle" });
   result.tituloMes = await page.title();
   result.etiquetaMes = (await page.locator("#monthLabel").textContent()).trim();
   result.fichasMes = await page.locator(".month-chip").count();
@@ -102,7 +102,7 @@ function parseICS(text) {
 
   // 375 px
   await page.setViewportSize({ width: 375, height: 812 });
-  await page.goto(`${base}/index.html`, { waitUntil: "networkidle" });
+  await page.goto(`${base}/html/index.html`, { waitUntil: "networkidle" });
   result.movil = await page.evaluate(() => ({
     anchoDocumento: document.documentElement.scrollWidth,
     semana: getComputedStyle(document.querySelector(".week-card")).display,
@@ -114,7 +114,7 @@ function parseICS(text) {
   }));
 
   // Detalle sin choque
-  await page.goto(`${base}/detalle.html?event=ingles-lun`, { waitUntil: "networkidle" });
+  await page.goto(`${base}/html/detalle.html?event=ingles-lun`, { waitUntil: "networkidle" });
   result.tituloSinChoque = (await page.locator("#conflictTitle").textContent()).trim();
   result.claseSinChoque = await page.locator("#conflictBox").getAttribute("class");
 

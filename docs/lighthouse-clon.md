@@ -11,8 +11,8 @@ recreación de tres pantallas del Sprint 1.
   categoría de Rendimiento.
 - Original: vista de semana del embed público
   `calendar.google.com/calendar/embed?src=...&ctz=America/Bogota`.
-- Kairo: `clon/index.html`, `clon/listado.html` y `clon/detalle.html`, servidos en
-  `http://127.0.0.1:4173`.
+- Kairo: `clon/html/index.html`, `clon/html/listado.html` y `clon/html/detalle.html`, servidos en
+  `http://127.0.0.1:4173/html/`.
 
 ## Resultados
 

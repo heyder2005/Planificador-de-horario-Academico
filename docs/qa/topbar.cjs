@@ -6,7 +6,7 @@ const base = process.env.KAIRO_URL || "http://127.0.0.1:4173";
 (async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 375, height: 812 } });
-  await page.goto(`${base}/index.html`, { waitUntil: "networkidle" });
+  await page.goto(`${base}/html/index.html`, { waitUntil: "networkidle" });
   const data = await page.evaluate(() => {
     const rect = (sel) => {
       const el = document.querySelector(sel);
