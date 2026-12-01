@@ -5,7 +5,8 @@ Aplicación web para ayudar a estudiantes universitarios a organizar sus materia
 **Kairo** es el nombre del producto y del prototipo visual del Sprint 1. La recreación de las
 pantallas está en [`clon/`](clon/index.html) (HTML, CSS y JavaScript puro), el estudio del sitio de
 referencia en [`docs/ingenieria-inversa.md`](docs/ingenieria-inversa.md) y los requisitos en
-[`docs/PRD.md`](docs/PRD.md).
+[`docs/PRD.md`](docs/PRD.md). La entrega completa, con enlaces y evidencias, está en
+[`docs/entrega-sprint-1.md`](docs/entrega-sprint-1.md).
 
 
 Plantilla del proyecto de **Lenguaje de Programación · 2026**.
@@ -106,7 +107,7 @@ db/
   init/                     crea la base de pruebas la primera vez que arranca Docker
   migrate.ts                ejecutor de migraciones
   seed.ts                   datos de prueba
-docs/                       PRD, ingeniería inversa, arquitectura, seguridad, reto, decisiones (adr/)
+docs/                       PRD, ingeniería inversa, entrega, QA, releases, arquitectura y decisiones
 scripts/                    backlog del curso y el script que lo carga en GitHub
 src/                        SCREAMING ARCHITECTURE: una carpeta por funcionalidad del negocio
   tasks/                    funcionalidad de ejemplo: modelo, SQL, rutas, cliente y pantalla
