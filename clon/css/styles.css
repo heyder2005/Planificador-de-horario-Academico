@@ -1,7 +1,15 @@
 /* ============================================================
-   Kairo · Planificador académico
-   Recreación de la experiencia de Google Calendar con marca propia.
-   HTML + CSS + JavaScript puro. Sin frameworks ni assets externos.
+   ARCHIVO:    clon/css/styles.css
+   FUNCIÓN:    Sistema visual completo de Kairo: colores, tipografía,
+               espaciado, componentes y adaptación a móvil.
+   CONTIENE:   variables de diseño, layout con sidebar, topbar, tarjetas,
+               grid semanal, grid mensual, agenda, detalle, modal, toast,
+               estados de choque y breakpoints 1180/980/760/420 px.
+   ASIGNACIÓN: Hoja única de las tres pantallas del Sprint 1 (H1.2):
+               html/index.html, html/listado.html y html/detalle.html.
+   EJECUTA:    Se carga con <link rel="stylesheet"> en cada HTML. No tiene
+               JavaScript; los estados interactivos los activa main.js con
+               clases como .is-open, .is-conflict y .is-ok.
    ============================================================ */
 
 :root {

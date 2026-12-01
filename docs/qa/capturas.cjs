@@ -5,9 +5,9 @@ const path = require("path");
 const base = process.env.KAIRO_URL || "http://127.0.0.1:4173";
 const imgDir = path.resolve(__dirname, "..", "img");
 const pages = [
-  ["semana", "/index.html"],
-  ["mes", "/listado.html"],
-  ["detalle", "/detalle.html?event=parcial-calculo"],
+  ["semana", "/html/index.html"],
+  ["mes", "/html/listado.html"],
+  ["detalle", "/html/detalle.html?event=parcial-calculo"],
 ];
 
 (async () => {

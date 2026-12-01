@@ -3,7 +3,7 @@
 Aplicación web para ayudar a estudiantes universitarios a organizar sus materias, detectar choques horarios y generar combinaciones óptimas de inscripción.
 
 **Kairo** es el nombre del producto y del prototipo visual del Sprint 1. La recreación de las
-pantallas está en [`clon/`](clon/index.html) (HTML, CSS y JavaScript puro), el estudio del sitio de
+pantallas está en [`clon/html/`](clon/html/index.html) (HTML, CSS y JavaScript puro), el estudio del sitio de
 referencia en [`docs/ingenieria-inversa.md`](docs/ingenieria-inversa.md) y los requisitos en
 [`docs/PRD.md`](docs/PRD.md). La entrega completa, con enlaces y evidencias, está en
 [`docs/entrega-sprint-1.md`](docs/entrega-sprint-1.md).
@@ -101,7 +101,11 @@ La primera vez que corras `npm run test:e2e` instala el navegador: `npx playwrig
   workflows/ci.yml          CI: lint, tipos, pruebas unitarias, integración, E2E y build
   ISSUE_TEMPLATE/           formularios para historias y errores
   pull_request_template.md  checklist y bitácora de IA de cada PR
-clon/                       Sprint 1: tu recreación en HTML, CSS y JS puro
+clon/                       Sprint 1: recreación en HTML, CSS y JS puro
+  html/                     Las tres pantallas
+  css/                      Hoja de estilos
+  js/                       Lógica de la recreación
+  assets/                   Iconos y recursos
 db/
   migrations/               cambios a la base, en SQL, numerados (001, 002…)
   init/                     crea la base de pruebas la primera vez que arranca Docker

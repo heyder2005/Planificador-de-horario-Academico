@@ -11,7 +11,7 @@ const imgDir = path.resolve(__dirname, "..", "img");
     viewport: { width: 375, height: 812 },
     deviceScaleFactor: 1,
   });
-  await page.goto(`${base}/index.html`, { waitUntil: "networkidle" });
+  await page.goto(`${base}/html/index.html`, { waitUntil: "networkidle" });
   for (const [name, y] of [["top", 0], ["mid", 620], ["bottom", 1300]]) {
     await page.evaluate((scrollY) => window.scrollTo(0, scrollY), y);
     await page.waitForTimeout(200);

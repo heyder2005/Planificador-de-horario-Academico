@@ -192,9 +192,9 @@ las fechas y horas correctas de Caracas.
 
 | Pantalla | Archivo | Propósito |
 | --- | --- | --- |
-| Semana | [`clon/index.html`](../clon/index.html) | Ver clases, choques y acciones principales |
-| Mes | [`clon/listado.html`](../clon/listado.html) | Ver evaluaciones, entregas y feriados |
-| Detalle | [`clon/detalle.html`](../clon/detalle.html) | Revisar un choque, editar y exportar un evento |
+| Semana | [`clon/html/index.html`](../clon/html/index.html) | Ver clases, choques y acciones principales |
+| Mes | [`clon/html/listado.html`](../clon/html/listado.html) | Ver evaluaciones, entregas y feriados |
+| Detalle | [`clon/html/detalle.html`](../clon/html/detalle.html) | Revisar un choque, editar y exportar un evento |
 
 Capturas de referencia en `docs/img/`: `clon-semana-1280.png`, `clon-semana-375.png`,
 `clon-mes-1280.png`, `clon-mes-375.png`, `clon-detalle-1280.png` y `clon-detalle-375.png`.

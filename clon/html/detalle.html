@@ -1,4 +1,17 @@
 <!doctype html>
+<!-- ============================================================
+     ARCHIVO:    clon/html/detalle.html
+     FUNCIÓN:    Detalle de un evento: explica el choque, muestra sus
+                 datos y permite editarlo, exportarlo o eliminarlo.
+     CONTIENE:   migas de pan, cabecera del evento, metadatos, descripción,
+                 compañeros, material, caja de choque y formulario lateral.
+     ASIGNACIÓN: Historia H1.2 del Sprint 1. Pantalla de detalle
+                 (body data-page="detalle"; lee ?event= de la URL).
+     EJECUTA:    Carga ../css/styles.css y ../js/main.js. main.js detecta
+                 data-page="detalle" y ejecuta renderDetail(), setupDetail()
+                 y updateConflictBox().
+     RUTA:       /clon/html/detalle.html?event=... (servida en /html/).
+     ============================================================ -->
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
@@ -13,8 +26,8 @@
     <meta property="og:description" content="Revisa el choque de horario, edita los datos y exporta el evento en .ics." />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_VE" />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body data-page="detalle">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -343,6 +356,6 @@
       <span data-toast-text></span>
     </div>
 
-    <script src="./main.js"></script>
+    <script src="../js/main.js"></script>
   </body>
 </html>
