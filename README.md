@@ -2,6 +2,11 @@
 
 Aplicación web para ayudar a estudiantes universitarios a organizar sus materias, detectar choques horarios y generar combinaciones óptimas de inscripción.
 
+**Kairo** es el nombre del producto y del prototipo visual del Sprint 1. La recreación de las
+pantallas está en [`clon/`](clon/index.html) (HTML, CSS y JavaScript puro), el estudio del sitio de
+referencia en [`docs/ingenieria-inversa.md`](docs/ingenieria-inversa.md) y los requisitos en
+[`docs/PRD.md`](docs/PRD.md).
+
 
 Plantilla del proyecto de **Lenguaje de Programación · 2026**.
 La guía completa de la actividad está en el repositorio del curso:

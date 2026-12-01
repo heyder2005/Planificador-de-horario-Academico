@@ -3,17 +3,323 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Recreación · Inicio</title>
+    <meta name="theme-color" content="#4f46e5" />
+    <meta
+      name="description"
+      content="Kairo es un planificador de horario académico para estudiantes venezolanos: organiza tus materias, detecta choques y exporta tu horario en .ics."
+    />
+    <title>Kairo · Horario semanal | Planificador académico</title>
+    <meta property="og:title" content="Kairo · Horario semanal" />
+    <meta property="og:description" content="Organiza tus materias de la UCV, detecta choques y exporta tu horario en .ics." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_VE" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body>
-    <header>
-      <!-- Tu marca, no la del sitio original -->
-    </header>
-    <main>
-      <!-- Pantalla 1 de 3 -->
-    </main>
-    <footer></footer>
+  <body data-page="semana">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <div class="sidebar-backdrop" data-sidebar-backdrop></div>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Navegación lateral">
+        <a class="brand" href="./index.html" aria-label="Kairo, inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3.2" y="4.6" width="17.6" height="16.2" rx="4.2" stroke="white" stroke-width="1.7" />
+              <path d="M7.4 2.8v3.4M16.6 2.8v3.4M3.6 9.2h16.8" stroke="white" stroke-width="1.7" stroke-linecap="round" />
+              <path d="M8.1 13.1h2.1v2.1H8.1zM13.8 13.1h2.1v2.1h-2.1zM8.1 17.1h2.1v1.4H8.1z" fill="white" />
+            </svg>
+          </span>
+          <span>
+            <span class="brand-name">Kairo</span>
+            <span class="brand-tag">Planificador académico</span>
+          </span>
+        </a>
+
+        <button class="btn btn-primary btn-block" type="button" data-open-modal>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          Nuevo evento
+        </button>
+
+        <section class="sidebar-section" aria-labelledby="mini-title">
+          <h2 class="sidebar-title" id="mini-title">
+            Diciembre 2026
+            <span class="mini-nav">
+              <button type="button" aria-label="Mes anterior" data-mini-prev>
+                <svg viewBox="0 0 24 24" fill="none"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" aria-label="Mes siguiente" data-mini-next>
+                <svg viewBox="0 0 24 24" fill="none"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </span>
+          </h2>
+          <div class="mini-calendar">
+            <div class="mini-grid" id="miniGrid" aria-label="Calendario de diciembre de 2026"></div>
+          </div>
+        </section>
+
+        <section class="sidebar-section" aria-labelledby="cals-title">
+          <h2 class="sidebar-title" id="cals-title">Mis calendarios <a href="./listado.html">Ver todo</a></h2>
+          <div class="calendar-list">
+            <label class="calendar-item">
+              <input type="checkbox" checked />
+              <span class="calendar-dot" aria-hidden="true"></span>
+              Materias
+              <span class="calendar-count">5</span>
+            </label>
+            <label class="calendar-item">
+              <input type="checkbox" checked />
+              <span class="calendar-dot rose" aria-hidden="true"></span>
+              Evaluaciones
+              <span class="calendar-count">3</span>
+            </label>
+            <label class="calendar-item">
+              <input type="checkbox" checked />
+              <span class="calendar-dot amber" aria-hidden="true"></span>
+              Entregas
+              <span class="calendar-count">2</span>
+            </label>
+            <label class="calendar-item">
+              <input type="checkbox" checked />
+              <span class="calendar-dot teal" aria-hidden="true"></span>
+              Vida universitaria
+              <span class="calendar-count">4</span>
+            </label>
+          </div>
+        </section>
+
+        <section class="sidebar-section" aria-labelledby="upcoming-title">
+          <h2 class="sidebar-title" id="upcoming-title">Próximos</h2>
+          <div class="upcoming">
+            <a class="upcoming-item" href="./detalle.html?event=parcial-calculo">
+              <span class="upcoming-bar" style="background: var(--rose)" aria-hidden="true"></span>
+              <span>
+                <strong>Parcial de Cálculo III</strong>
+                <small>Jue 3 dic · Aula 204</small>
+              </span>
+              <time datetime="2026-12-03T07:00">07:00</time>
+            </a>
+            <a class="upcoming-item" href="./detalle.html?event=entrega-bd">
+              <span class="upcoming-bar" style="background: var(--amber)" aria-hidden="true"></span>
+              <span>
+                <strong>Entrega: Proyecto BD</strong>
+                <small>Vie 4 dic · Todo el día</small>
+              </span>
+              <time datetime="2026-12-04">—</time>
+            </a>
+            <a class="upcoming-item" href="./detalle.html?event=parcial-fisica">
+              <span class="upcoming-bar" style="background: var(--rose)" aria-hidden="true"></span>
+              <span>
+                <strong>Parcial de Física II</strong>
+                <small>Mié 9 dic · Lab. 2</small>
+              </span>
+              <time datetime="2026-12-09T08:00">08:00</time>
+            </a>
+          </div>
+        </section>
+
+        <div class="profile">
+          <span class="avatar" aria-hidden="true">AP</span>
+          <span>
+            <span class="profile-name">Andrea Pérez</span>
+            <span class="profile-role">Estudiante · UCV Caracas</span>
+          </span>
+        </div>
+      </aside>
+
+      <div class="main">
+        <header class="topbar">
+          <div class="topbar-inner">
+            <button class="icon-btn menu-btn" type="button" data-toggle-sidebar aria-label="Abrir menú" aria-expanded="false" aria-controls="sidebar">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+
+            <nav class="date-nav" aria-label="Navegación por fecha">
+              <a class="btn btn-today" href="./index.html">Hoy</a>
+              <button class="icon-btn" type="button" aria-label="Semana anterior" data-week-prev>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="icon-btn" type="button" aria-label="Semana siguiente" data-week-next>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="date-label" type="button">
+                30 nov – 6 dic 2026
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </nav>
+
+            <nav class="view-switch" aria-label="Vista del calendario">
+              <a href="./index.html" aria-current="page">Semana</a>
+              <a href="./listado.html">Mes</a>
+              <a href="./listado.html#agenda">Agenda</a>
+            </nav>
+
+            <div class="topbar-spacer"></div>
+
+            <div class="search">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <label class="sr-only" for="search">Buscar materia, aula o profesor</label>
+              <input id="search" type="search" placeholder="Buscar materia, aula o profesor" autocomplete="off" />
+            </div>
+
+            <div class="top-actions">
+              <button class="icon-btn" type="button" aria-label="Ayuda">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M9.7 9.2a2.4 2.4 0 0 1 4.6.7c0 1.7-2.3 1.9-2.3 3.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>
+              </button>
+              <button class="icon-btn" type="button" aria-label="Configuración">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z" stroke="currentColor" stroke-width="2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.3 2.3-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.2h-3.3v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1L5.9 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H4.6v-3.3h.2a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9L5.9 7.7 8.2 5.4l.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.5v-.2h3.3v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1 2.3 2.3-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1h.2v3.3h-.2a1.7 1.7 0 0 0-1.5 1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </button>
+              <span class="avatar top-avatar" aria-label="Perfil de Andrea Pérez">AP</span>
+            </div>
+          </div>
+        </header>
+
+        <main class="content" id="main">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow">Semestre 2026-II · UCV Caracas</span>
+              <h1>Tu semana, sin choques.</h1>
+              <p>
+                Horario de Ingeniería de Computación, semestre 2026-II. Revisa tus clases, detecta
+                cruces antes de inscribirte y exporta tu semana a cualquier calendario.
+              </p>
+            </div>
+            <div class="head-actions">
+              <button class="btn btn-ghost" type="button" data-export-ics>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 20h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Exportar .ics
+              </button>
+              <button class="btn btn-primary" type="button" data-open-modal>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                Nueva materia
+              </button>
+            </div>
+          </div>
+
+          <div class="stats" aria-label="Resumen del semestre">
+            <div class="stat">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16.5A2.5 2.5 0 0 1 17.5 22H6.5A2.5 2.5 0 0 1 4 19.5v-14Z" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h8M8 11h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <div><strong>5</strong><span>materias inscritas</span></div>
+            </div>
+            <div class="stat">
+              <span class="stat-icon teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>15</strong><span>créditos UCV</span></div>
+            </div>
+            <div class="stat">
+              <span class="stat-icon rose" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 9v4m0 3h.01M10.3 3.9 2.7 17.1A2 2 0 0 0 4.4 20h15.2a2 2 0 0 0 1.7-2.9L13.7 3.9a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>1</strong><span>choque por resolver</span></div>
+            </div>
+          </div>
+
+          <div class="conflict-banner" role="status">
+            <span class="conflict-banner-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 9v4m0 3h.01M10.3 3.9 2.7 17.1A2 2 0 0 0 4.4 20h15.2a2 2 0 0 0 1.7-2.9L13.7 3.9a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong>Choque detectado:</strong> el Parcial de Cálculo III (jue 3, 07:00–09:00) se cruza
+              con Física II (08:00–10:00) durante 1 hora.
+            </div>
+            <a class="conflict-banner-link" href="./detalle.html?event=parcial-calculo">Revisar choque</a>
+          </div>
+
+          <section class="week-card" aria-label="Horario semanal del 30 de noviembre al 6 de diciembre de 2026">
+            <div class="week-scroll">
+              <div class="week-head" id="weekHead"></div>
+              <div class="allday-row" id="alldayRow"></div>
+              <div class="week-canvas" id="weekCanvas"></div>
+            </div>
+            <div class="week-footer">
+              <div class="legend" aria-label="Leyenda de colores">
+                <span class="legend-item"><span class="legend-swatch"></span> Clase</span>
+                <span class="legend-item"><span class="legend-swatch teal"></span> Laboratorio</span>
+                <span class="legend-item"><span class="legend-swatch amber"></span> Estudio / entrega</span>
+                <span class="legend-item"><span class="legend-swatch rose"></span> Evaluación</span>
+              </div>
+              <span>GMT-4 · Hora de Venezuela</span>
+            </div>
+          </section>
+
+          <section class="mobile-agenda" id="mobileAgenda" aria-label="Agenda semanal en formato lista"></section>
+
+          <p class="sr-only" id="searchStatus" aria-live="polite"></p>
+        </main>
+      </div>
+    </div>
+
+    <!-- Modal para crear un evento -->
+    <div class="modal-backdrop" data-modal aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <h2 id="modalTitle">Nuevo evento académico</h2>
+          <button class="modal-close" type="button" data-close-modal aria-label="Cerrar">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <form id="eventForm">
+          <div class="field">
+            <label for="newTitle">Título</label>
+            <input id="newTitle" name="title" type="text" placeholder="Ej. Parcial de Álgebra" required />
+          </div>
+          <div class="field">
+            <label for="newSubject">Materia</label>
+            <input id="newSubject" name="subject" type="text" placeholder="Ej. Álgebra Lineal" required />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="newDate">Fecha</label>
+              <input id="newDate" name="date" type="date" value="2026-12-03" required />
+            </div>
+            <div class="field">
+              <label for="newType">Tipo</label>
+              <select id="newType" name="type">
+                <option value="class">Clase</option>
+                <option value="exam">Evaluación</option>
+                <option value="delivery">Entrega</option>
+                <option value="study">Estudio</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="newStart">Inicio</label>
+              <input id="newStart" name="start" type="time" value="09:00" required />
+            </div>
+            <div class="field">
+              <label for="newEnd">Fin</label>
+              <input id="newEnd" name="end" type="time" value="11:00" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="newRoom">Aula o lugar</label>
+            <input id="newRoom" name="room" type="text" placeholder="Ej. Aula 204, Ciudad Universitaria" />
+          </div>
+          <div class="field">
+            <label for="newNotes">Notas</label>
+            <textarea id="newNotes" name="notes" placeholder="Temas, material o recordatorios"></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Guardar en mi horario</button>
+            <button class="btn btn-ghost" type="button" data-close-modal>Cancelar</button>
+          </div>
+          <p class="form-note">Demo: el evento se guarda solo en esta sesión del navegador.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span data-toast-text></span>
+    </div>
+
     <script src="./main.js"></script>
   </body>
 </html>
