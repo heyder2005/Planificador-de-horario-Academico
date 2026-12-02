@@ -1,3 +1,12 @@
+-- ============================================================
+-- ARCHIVO:      db/migrations/001_init.sql
+-- FUNCIÓN:      crea la tabla de ejemplo tasks de la plantilla.
+-- CONTIENE:     CREATE TABLE tasks con id, title, done y created_at.
+-- ASIGNACIÓN:   Sprint 2 · H10.1/H10.2; es el ejemplo que debes reemplazar por tu modelo.
+-- EJECUTA:      lo aplica db/migrate.ts la primera vez; queda anotado en schema_migrations.
+-- DÓNDE CAMBIAR: no edites este archivo; crea 002_<tu-modelo>.sql con tus tablas y relaciones.
+-- ============================================================
+
 -- Migración 001 · Tabla de EJEMPLO de la plantilla.
 --
 -- Cómo funcionan las migraciones (historia H10.2):

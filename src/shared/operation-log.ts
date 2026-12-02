@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/shared/operation-log.ts
+// FUNCIÓN:      define el contrato del log de operaciones que el estudiante debe implementar.
+// CONTIENE:     OperationLog y openOperationLog(), que por ahora lanza «Pendiente: historia H5.2».
+// ASIGNACIÓN:   Sprint 5 · H5.2 (archivos, descriptores y log append-only).
+// EJECUTA:      todavía no se usa; lo llamará server.ts cuando esté implementado.
+// DÓNDE CAMBIAR: implementa openOperationLog con open(..., 'a'), handle.write y handle.close.
+// ============================================================
+
 // Historia H5.2 · Log de operaciones con descriptores de archivo (Unidad 3).
 //
 // Tu tarea: implementar un log "append-only" (solo se agrega al final) donde cada

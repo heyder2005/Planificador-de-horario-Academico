@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/app/server.ts
+// FUNCIÓN:      arranca la API Express, conecta PostgreSQL y cierra el proceso de forma ordenada.
+// CONTIENE:     loadConfig, createPool, createApp, app.listen y el manejo de SIGINT/SIGTERM.
+// ASIGNACIÓN:   Sprint 2 · H2.2 (configuración por entorno) y H5.1 (API REST).
+// EJECUTA:      npm run dev (API + web) o npm start dentro del contenedor; expone /api.
+// DÓNDE CAMBIAR: el puerto se cambia en .env (PORT); las rutas se registran en src/app/create-app.ts.
+// ============================================================
+
 // Punto de entrada del servidor.
 // Node.js ejecuta este archivo TypeScript directamente (borra los tipos al cargar),
 // por eso no hace falta compilar el backend.

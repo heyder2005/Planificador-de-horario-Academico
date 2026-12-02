@@ -1,4 +1,13 @@
-﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
+/* ============================================================
+   ARCHIVO:      docs/qa/flujos.cjs
+   FUNCIÓN:      prueba los flujos interactivos del clon.
+   CONTIENE:     choque, detalle, modal, búsqueda y descarga .ics.
+   ASIGNACIÓN:   Sprint 1 · H1.2/H1.3.
+   EJECUTA:      node docs/qa/flujos.cjs
+   DÓNDE CAMBIAR: KAIRO_URL y los textos/selectores de cada flujo.
+   ============================================================ */
+
+/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 const fs = require("fs");
 const os = require("os");

@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      eslint.config.js
+// FUNCIÓN:      define las reglas de estilo y errores que revisa ESLint.
+// CONTIENE:     configuración de JS/TS, globals de Node y navegador, y reglas del curso.
+// ASIGNACIÓN:   Sprint 2 · calidad obligatoria antes de cada commit.
+// EJECUTA:      npm run lint (incluido en npm run check).
+// DÓNDE CAMBIAR: no desactives no-explicit-any ni no-unused-vars; corrige el código.
+// ============================================================
+
 // ESLint revisa el estilo y errores comunes.  Ejecuta:  npm run lint
 import js from '@eslint/js';
 import { defineConfig } from 'eslint/config';

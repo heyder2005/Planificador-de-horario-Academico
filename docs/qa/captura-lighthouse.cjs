@@ -1,4 +1,13 @@
-﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
+/* ============================================================
+   ARCHIVO:      docs/qa/captura-lighthouse.cjs
+   FUNCIÓN:      genera la captura del informe Lighthouse.
+   CONTIENE:     abre el HTML del informe y captura la zona de puntajes.
+   ASIGNACIÓN:   Sprint 1 · H1.3.
+   EJECUTA:      node docs/qa/captura-lighthouse.cjs
+   DÓNDE CAMBIAR: las rutas del informe y la captura al inicio del archivo.
+   ============================================================ */
+
+/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 const path = require("path");
 const { pathToFileURL } = require("url");

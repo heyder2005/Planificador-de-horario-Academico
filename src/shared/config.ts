@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/shared/config.ts
+// FUNCIÓN:      lee y valida la configuración del proceso desde las variables de entorno.
+// CONTIENE:     Config, required() y loadConfig() con PORT, DATABASE_URL y DEBUG.
+// ASIGNACIÓN:   Sprint 2 · H2.2 (configuración por entorno y modo DEBUG).
+// EJECUTA:      lo llama src/app/server.ts al arrancar; falla con un mensaje claro si falta una variable.
+// DÓNDE CAMBIAR: los valores van en .env (copia .env.example); no escribas secretos en este archivo.
+// ============================================================
+
 // Configuración por entorno (Unidad 1).
 // Equivale a la "compilación condicional" de C: el mismo código se comporta
 // distinto según las variables de entorno, sin cambiar una línea.

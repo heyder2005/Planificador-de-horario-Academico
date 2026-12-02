@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/tasks/task.routes.ts
+// FUNCIÓN:      expone los endpoints REST de tareas y valida cada entrada antes de tocar la base.
+// CONTIENE:     createTaskRouter con GET, GET/:id, POST, PUT y DELETE sobre /api/tasks.
+// ASIGNACIÓN:   Sprint 2 · H5.1 (CRUD de la entidad principal).
+// EJECUTA:      lo monta create-app.ts en /api/tasks; responde 400 con los errores de Zod.
+// DÓNDE CAMBIAR: agrega o ajusta endpoints aquí y valida con el esquema del *.model.ts de tu entidad.
+// ============================================================
+
 // Rutas HTTP de la entidad de ejemplo. Cada ruta: valida la entrada con Zod,
 // llama al repositorio y responde con el código HTTP correcto.
 //

@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      tsconfig.json
+// FUNCIÓN:      configura TypeScript en modo estricto para revisar tipos sin generar archivos.
+// CONTIENE:     target, module nodenext, strict, noEmit y las carpetas incluidas.
+// ASIGNACIÓN:   Sprint 2 · H2.4 (TypeScript estricto, sin any).
+// EJECUTA:      npm run typecheck (tsc).
+// DÓNDE CAMBIAR: no desactives strict; si agregas una carpeta de código, inclúyela en include.
+// ============================================================
+
 {
   // TypeScript solo REVISA los tipos (npm run typecheck); no genera archivos.
   // El backend lo ejecuta Node.js directamente y el frontend lo empaqueta Vite.

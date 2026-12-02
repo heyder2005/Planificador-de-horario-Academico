@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/tasks/task.view.ts
+// FUNCIÓN:      pinta la pantalla de tareas de la plantilla y conecta el formulario con la API.
+// CONTIENE:     startTaskView, el formulario, la lista, el contador, el estado vacío y los errores.
+// ASIGNACIÓN:   Sprint 2 · H2.1; es la pantalla de ejemplo que ya no usa index.html.
+// EJECUTA:      se arranca con startTaskView(); main.ts ya no la importa.
+// DÓNDE CAMBIAR: reemplázala por src/schedules/schedule.view.ts o por la vista de tu funcionalidad.
+// ============================================================
+
 // Pantalla de la funcionalidad "tareas": TypeScript + DOM, sin framework.
 // src/app/web/main.ts la arranca con startTaskView().
 import { taskApi } from './task.api.ts';

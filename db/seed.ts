@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      db/seed.ts
+// FUNCIÓN:      llena la base de desarrollo con 10.000 tareas de prueba para medir rendimiento.
+// CONTIENE:     conexión con DATABASE_URL, TRUNCATE tasks, inserción masiva y confirmación.
+// ASIGNACIÓN:   Sprint 0/2 · datos de prueba para H4.3 (benchmark) y H5.1.
+// EJECUTA:      npm run db:seed; solo debe usarse en desarrollo, porque borra la tabla tasks.
+// DÓNDE CAMBIAR: cuando cambies de entidad, actualiza la tabla y las columnas; no ejecutes esto en producción.
+// ============================================================
+
 // Datos de prueba (historia H10.3).  Ejecuta:  npm run seed
 //
 // Genera 10.000 tareas de ejemplo con una sola consulta usando generate_series,

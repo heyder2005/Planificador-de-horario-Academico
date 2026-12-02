@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      tests/unit/architecture.test.ts
+// FUNCIÓN:      comprueba que src/ siga organizado por funcionalidades y no por capas técnicas.
+// CONTIENE:     lectura del árbol de src/, lista de carpetas prohibidas e imports entre capas.
+// ASIGNACIÓN:   Sprint 2 · H2.1 (screaming architecture).
+// EJECUTA:      npm test (proyecto unit); debe quedar en verde antes de cada PR.
+// DÓNDE CAMBIAR: si agregas una funcionalidad, crea su carpeta en src/; no cambies las reglas para saltarte el test.
+// ============================================================
+
 // Prueba de arquitectura · Screaming architecture.
 //
 // La estructura de src/ debe "gritar" de qué trata el producto: una carpeta por funcionalidad
