@@ -1,4 +1,13 @@
-﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
+/* ============================================================
+   ARCHIVO:      docs/qa/objetivos-tactiles.cjs
+   FUNCIÓN:      cuenta los controles visibles menores de 24 px.
+   CONTIENE:     recorre botones, enlaces e inputs en 375 px.
+   ASIGNACIÓN:   Sprint 1 · H1.3 (accesibilidad).
+   EJECUTA:      node docs/qa/objetivos-tactiles.cjs
+   DÓNDE CAMBIAR: KAIRO_URL y el umbral de tamaño.
+   ============================================================ */
+
+/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 
 const base = process.env.KAIRO_URL || "http://127.0.0.1:4173";

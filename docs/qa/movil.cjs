@@ -1,4 +1,13 @@
-﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
+/* ============================================================
+   ARCHIVO:      docs/qa/movil.cjs
+   FUNCIÓN:      comprueba la versión móvil a 375 px.
+   CONTIENE:     mide scrollWidth, visibilidad de la agenda y controles táctiles pequeños.
+   ASIGNACIÓN:   Sprint 1 · H1.2/H1.3.
+   EJECUTA:      node docs/qa/movil.cjs
+   DÓNDE CAMBIAR: KAIRO_URL y las medidas dentro del evaluate.
+   ============================================================ */
+
+/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 const path = require("path");
 

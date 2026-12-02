@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/tasks/task.model.ts
+// FUNCIÓN:      define el modelo y la validación Zod de la funcionalidad de ejemplo «tareas».
+// CONTIENE:     TaskInput (Zod), el tipo TaskInput y el tipo Task que comparten API y frontend.
+// ASIGNACIÓN:   Sprint 2 · H2.4 (tipos compartidos); src/tasks es el ejemplo que debes reemplazar.
+// EJECUTA:      lo importan task.repository.ts, task.routes.ts, task.api.ts y task.view.ts.
+// DÓNDE CAMBIAR: crea src/<tu-funcionalidad>/<tu-funcionalidad>.model.ts y borra esta carpeta cuando migres.
+// ============================================================
+
 // Modelo de la funcionalidad "tareas": tipos y validaciones que usan tanto la API como el frontend.
 // "tasks" es solo la funcionalidad de EJEMPLO de la plantilla: crea una carpeta por cada
 // funcionalidad de tu producto (src/sales, src/products…) y borra esta cuando ya no la necesites.

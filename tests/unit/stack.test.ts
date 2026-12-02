@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      tests/unit/stack.test.ts
+// FUNCIÓN:      prueba la pila de ejemplo y sirve de modelo para tus propias pruebas.
+// CONTIENE:     casos de pila vacía, orden LIFO, tamaño y pop.
+// ASIGNACIÓN:   Sprint 3 · ejemplo resuelto para H3.1/H3.2.
+// EJECUTA:      npm test (proyecto unit).
+// DÓNDE CAMBIAR: úsalo como plantilla; si cambias la API de Stack, actualiza estos casos.
+// ============================================================
+
 // Pruebas unitarias de la pila de ejemplo. Úsalas como modelo para las tuyas.
 // Patrón de cada prueba: preparar → actuar → comprobar.
 import { describe, expect, it } from 'vitest';

@@ -1,4 +1,13 @@
 #!/usr/bin/env node
+// ============================================================
+// ARCHIVO:      scripts/crear-backlog.mjs
+// FUNCIÓN:      crea las historias del curso como issues de GitHub y las agrega al Project.
+// CONTIENE:     lectura de backlog.json, gh issue create, gh project item-add y modo --dry-run.
+// ASIGNACIÓN:   Sprint 0 · H0.1 (repositorio y tablero organizados).
+// EJECUTA:      node scripts/crear-backlog.mjs --dry-run (simulación) o sin --dry-run para publicar.
+// DÓNDE CAMBIAR: edita scripts/backlog.json para cambiar textos; este script solo los recorre.
+// ============================================================
+
 // Carga el backlog común del curso en TU repositorio de GitHub:
 //   1. Etiquetas (labels): una por épica, más "historia", "bonus" y "bug".
 //   2. Hitos (milestones): Sprint 0 … Sprint 6, con su fecha de entrega.

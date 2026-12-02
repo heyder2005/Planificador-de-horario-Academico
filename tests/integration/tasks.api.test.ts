@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      tests/integration/tasks.api.test.ts
+// FUNCIÓN:      prueba la API de tareas contra una base PostgreSQL real.
+// CONTIENE:     GET /api/health y el CRUD de /api/tasks con supertest y TEST_DATABASE_URL.
+// ASIGNACIÓN:   Sprint 2 · H5.1 (API REST con pruebas de integración).
+// EJECUTA:      npm run test:integration; antes limpia la tabla tasks.
+// DÓNDE CAMBIAR: cuando reemplaces tasks por tu entidad, crea el test de tu API y ajusta el TRUNCATE.
+// ============================================================
+
 // Prueba de integración: la API completa contra un PostgreSQL REAL (base app_test).
 // Requisito: la base debe estar corriendo →  docker compose up -d
 import request from 'supertest';

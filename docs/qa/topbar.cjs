@@ -1,4 +1,13 @@
-﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
+/* ============================================================
+   ARCHIVO:      docs/qa/topbar.cjs
+   FUNCIÓN:      revisa que la barra superior no se solape en móvil.
+   CONTIENE:     mide los rectángulos de menú, fecha, avatar, vistas y buscador.
+   ASIGNACIÓN:   Sprint 1 · H1.3.
+   EJECUTA:      node docs/qa/topbar.cjs
+   DÓNDE CAMBIAR: KAIRO_URL y los selectores de la barra superior.
+   ============================================================ */
+
+/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 
 const base = process.env.KAIRO_URL || "http://127.0.0.1:4173";

@@ -11,7 +11,7 @@
 | Sitio de referencia | Google Calendar (`calendar.google.com`) |
 | Compañero revisor | Por confirmar |
 | Reto técnico | Detección de choques de horario + exportación a `.ics` |
-| Contexto | Universidad Central de Venezuela (UCV), Caracas; hora `America/Caracas` (GMT-4) |
+| Contexto | Universidad Nacional Experimental Politécnica de la Fuerza Armada (UNEFA), Caracas; hora `America/Caracas` (GMT-4) |
 | Versión del documento | Sprint 1 · 30 de noviembre de 2026 |
 | URL desplegada | Se completa en el Sprint 5 |
 
@@ -45,7 +45,7 @@ Consecuencias observadas:
 
 ### 3.1 Usuario principal: estudiante de pregrado
 
-Andrea, 20 años, cursa Ingeniería de Computación en la UCV. Planifica el semestre desde el
+Andrea, 20 años, cursa Ingeniería de Computación en la UNEFA. Planifica el semestre desde el
 portátil, pero el día de la inscripción usa el celular. Necesita ver qué grupos se solapan, cambiar
 una materia sin romper el resto del horario y llevar las fechas importantes a su calendario.
 
@@ -60,7 +60,7 @@ Necesita comparar grupos y compartir un horario de referencia.
 ### 3.3 Fuera del usuario objetivo
 
 - Personal administrativo que gestiona matrícula y pagos.
-- Estudiantes de otras universidades en el MVP (el modelo es configurable, pero la semilla es UCV).
+- Estudiantes de otras universidades en el MVP (el modelo es configurable, pero la semilla es UNEFA).
 
 ## 4. Objetivos y métricas
 
@@ -200,7 +200,7 @@ Capturas de referencia en `docs/img/`: `clon-semana-1280.png`, `clon-semana-375.
 `clon-mes-1280.png`, `clon-mes-375.png`, `clon-detalle-1280.png` y `clon-detalle-375.png`.
 
 La recreación usa HTML, CSS y JavaScript puro. No incluye login ni pagos. Los datos son ficticios y
-el contexto es la UCV, semestre 2026-II.
+el contexto es la UNEFA, semestre 2026-II.
 
 ## 9. Requisitos no funcionales
 
@@ -330,7 +330,7 @@ tres pantallas. El original obtuvo Accesibilidad 100, Buenas prácticas 100 y SE
 
 ## 12. Riesgos y preguntas abiertas
 
-- **Carga de la oferta:** no hay API pública de la UCV; el catálogo se llena a mano o por CSV.
+- **Carga de la oferta:** no hay API pública de la UNEFA; el catálogo se llena a mano o por CSV.
   ¿Cuántas materias y grupos entran en la semilla?
 - **Explosión combinatoria:** el número de combinaciones crece rápido. Hay que podar por choques
   antes de expandir y limitar el resultado a las mejores 20.

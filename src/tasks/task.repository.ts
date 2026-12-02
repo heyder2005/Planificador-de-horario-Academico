@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/tasks/task.repository.ts
+// FUNCIÓN:      ejecuta el SQL parametrizado de las tareas contra PostgreSQL, sin ORM.
+// CONTIENE:     createTaskRepository, list/get/create/update/remove y la conversión de filas a Task.
+// ASIGNACIÓN:   Sprint 2 · H2.1 y H5.1; es el patrón para tu repositorio de horarios.
+// EJECUTA:      lo usa task.routes.ts; cada consulta recibe el Pool de src/shared/db.ts.
+// DÓNDE CAMBIAR: al crear tu entidad, copia este patrón a src/<funcionalidad>/<funcionalidad>.repository.ts.
+// ============================================================
+
 // Repositorio: el ÚNICO lugar donde se escribe SQL para la entidad "tasks".
 // Regla de seguridad (H10.4 y H11.3): toda consulta es parametrizada ($1, $2...).
 // Nunca concatenes texto del usuario dentro del SQL: eso abre la puerta a la inyección SQL.

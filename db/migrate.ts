@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      db/migrate.ts
+// FUNCIÓN:      aplica en orden las migraciones SQL pendientes y registra cuáles ya corrieron.
+// CONTIENE:     migrate(), lectura de db/migrations, tabla schema_migrations y modo --reset.
+// ASIGNACIÓN:   Sprint 2 · H10.2 (migraciones) y base para H10.1 (modelo entidad-relación).
+// EJECUTA:      npm run migrate (aplica pendientes) y npm run db:reset (borra y recrea).
+// DÓNDE CAMBIAR: nunca edites una migración ya aplicada; crea db/migrations/NNN_descripcion.sql.
+// ============================================================
+
 // Ejecutor de migraciones SQL, escrito a mano para que veas que no hay magia.
 //
 //   npm run migrate    aplica las migraciones pendientes

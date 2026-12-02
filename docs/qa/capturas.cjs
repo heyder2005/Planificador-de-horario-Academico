@@ -1,4 +1,13 @@
-﻿/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
+/* ============================================================
+   ARCHIVO:      docs/qa/capturas.cjs
+   FUNCIÓN:      toma las capturas de semana, mes y detalle en 1280 y 375 px.
+   CONTIENE:     abre las tres páginas, guarda PNG en docs/img y reporta errores de consola.
+   ASIGNACIÓN:   Sprint 1 · H1.2; se ejecuta desde la raíz con node docs/qa/capturas.cjs.
+   EJECUTA:      node docs/qa/capturas.cjs
+   DÓNDE CAMBIAR: KAIRO_URL (por defecto http://127.0.0.1:4173) y la lista pages.
+   ============================================================ */
+
+/* eslint-disable @typescript-eslint/no-require-imports -- script de QA ejecutado con CommonJS */
 const { chromium } = require("playwright");
 const path = require("path");
 

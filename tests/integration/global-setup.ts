@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      tests/integration/global-setup.ts
+// FUNCIÓN:      prepara la base de pruebas antes de ejecutar la suite de integración.
+// CONTIENE:     lectura de TEST_DATABASE_URL y migrate(url, { reset: true }).
+// ASIGNACIÓN:   Sprint 2 · H5.1/H10.2.
+// EJECUTA:      lo llama Vitest automáticamente al iniciar el proyecto integration.
+// DÓNDE CAMBIAR: solo toca TEST_DATABASE_URL; nunca apuntes esto a la base de desarrollo.
+// ============================================================
+
 // Antes de las pruebas de integración: apunta a la base de PRUEBAS y la deja limpia.
 // Así las pruebas nunca tocan tus datos de desarrollo.
 import { migrate } from '../../db/migrate.ts';

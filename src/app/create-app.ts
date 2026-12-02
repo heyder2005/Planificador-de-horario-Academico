@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      src/app/create-app.ts
+// FUNCIÓN:      arma la aplicación Express, registra las rutas y sirve el frontend compilado.
+// CONTIENE:     middlewares, /api/health, el router de tareas, el manejo de errores Zod y dist/web.
+// ASIGNACIÓN:   Sprint 2 · H2.1 (screaming architecture) y H5.1 (API REST).
+// EJECUTA:      lo llama server.ts; las pruebas de integración usan createApp({ pool }).
+// DÓNDE CAMBIAR: aquí agregas el router de tu funcionalidad (por ejemplo schedules) cuando exista.
+// ============================================================
+
 // Arma la aplicación Express: conecta las rutas de cada funcionalidad del producto.
 // Recibe sus dependencias (el pool de la base de datos) en lugar de crearlas: así las
 // pruebas de integración pueden pasar la base de pruebas.

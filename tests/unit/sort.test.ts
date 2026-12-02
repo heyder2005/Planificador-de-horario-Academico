@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      tests/unit/sort.test.ts
+// FUNCIÓN:      prueba el ordenamiento de ejemplo y deja pendientes los algoritmos propios.
+// CONTIENE:     bubbleSort resuelto y casos it.todo para mergeSort y quickSort.
+// ASIGNACIÓN:   Sprint 4 · H4.1 y H4.2 (búsqueda y ordenamiento).
+// EJECUTA:      npm test (proyecto unit).
+// DÓNDE CAMBIAR: implementa los casos it.todo cuando escribas tus algoritmos en src/shared/algorithms.
+// ============================================================
+
 // Pruebas de ordenamiento y búsqueda.
 // Las marcadas con `it.todo` son tuyas: cuando implementes el algoritmo, cambia
 // `it.todo('…')` por `it('…', () => { … })` y escribe la prueba.

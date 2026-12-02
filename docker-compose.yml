@@ -1,3 +1,12 @@
+# ============================================================
+# ARCHIVO:      docker-compose.yml
+# FUNCIÓN:      define PostgreSQL, Adminer y la aplicación para desarrollo y producción local.
+# CONTIENE:     servicios db, adminer (perfil tools) y app (perfil full), volumen y healthcheck.
+# ASIGNACIÓN:   Sprint 0 · H0.4 (entorno reproducible).
+# EJECUTA:      docker compose up -d; con --profile tools o --profile full según lo que necesites.
+# DÓNDE CAMBIAR: el puerto externo de PostgreSQL es 5433; si lo cambias, actualiza .env.
+# ============================================================
+
 # Docker Compose describe los servicios del proyecto. Comandos más usados:
 #
 #   docker compose up -d                       levanta solo PostgreSQL (lo normal al programar)

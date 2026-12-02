@@ -1,3 +1,12 @@
+// ============================================================
+// ARCHIVO:      tests/unit/structures.test.ts
+// FUNCIÓN:      reúne las pruebas pendientes de las estructuras de datos propias (épica E3).
+// CONTIENE:     describe de DoublyLinkedList, Queue y HashTable con varios it.todo.
+// ASIGNACIÓN:   Sprint 3 · H3.1, H3.3 y H3.4.
+// EJECUTA:      npm test (proyecto unit); los it.todo se convierten en pruebas reales al implementar.
+// DÓNDE CAMBIAR: cambia cada it.todo por un it con expect; no borres los casos que ya existen.
+// ============================================================
+
 // Pruebas pendientes de tus estructuras de datos (épica E3).
 // Cuando implementes cada una, reemplaza `it.todo` por pruebas reales.
 // Criterio de H8.1: al menos 20 pruebas unitarias en verde al final del semestre.
