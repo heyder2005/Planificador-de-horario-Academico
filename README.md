@@ -6,7 +6,8 @@ Aplicación web para ayudar a estudiantes universitarios a organizar sus materia
 pantallas está en [`clon/html/`](clon/html/index.html) (HTML, CSS y JavaScript puro), el estudio del sitio de
 referencia en [`docs/ingenieria-inversa.md`](docs/ingenieria-inversa.md) y los requisitos en
 [`docs/PRD.md`](docs/PRD.md). La entrega completa, con enlaces y evidencias, está en
-[`docs/entrega-sprint-1.md`](docs/entrega-sprint-1.md).
+[`docs/entrega-sprint-1.md`](docs/entrega-sprint-1.md). Para saber qué hace cada archivo y
+dónde cambiar cada parte, consulta el [`docs/mapa-de-archivos.md`](docs/mapa-de-archivos.md).
 
 
 Plantilla del proyecto de **Lenguaje de Programación · 2026**.

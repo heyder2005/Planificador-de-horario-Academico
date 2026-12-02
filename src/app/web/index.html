@@ -1,42 +1,307 @@
+<!--
+  ARCHIVO: index.html
+  FUNCIÓN: pantalla principal de Kairo, el planificador de horario académico.
+  CONTIENE: barra lateral, barra superior, resumen de la semana, aviso de choques,
+            contenedor de la rejilla semanal, agenda móvil y dos diálogos (crear y detalle).
+  ASIGNACIÓN: Sprint 2 · primera pantalla real del producto (reemplaza la plantilla de tareas).
+  EJECUTA: carga ./main.ts, que arranca startScheduleView() de src/schedules/schedule.view.ts.
+  DÓNDE CAMBIAR: textos fijos de la estructura; los eventos y las fechas se generan en
+                 src/schedules/schedule.demo.ts y src/schedules/schedule.view.ts.
+-->
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Mi producto · proyecto de Lenguaje de Programación" />
-    <title>Mi producto</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <h1>Mi producto</h1>
-      <p>Plantilla de ejemplo. Reemplaza esta pantalla por la de tu producto.</p>
-    </header>
 
-    <main>
-      <section aria-labelledby="new-task-title">
-        <h2 id="new-task-title">Nueva tarea</h2>
-        <form id="task-form" novalidate>
-          <label for="task-title">Título</label>
-          <div class="row">
-            <input id="task-title" name="title" type="text" maxlength="120" required autocomplete="off" />
-            <button type="submit">Agregar</button>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Kairo organiza tu horario académico, detecta choques entre materias y exporta la semana a tu calendario." />
+  <meta property="og:title" content="Kairo · Planificador de horario académico" />
+  <meta property="og:description"
+    content="Organiza tus materias, detecta choques y exporta tu horario en formato .ics." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_VE" />
+  <title>Kairo · Planificador de horario académico</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+      <a class="brand" href="./index.html" aria-label="Kairo, inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 4v16M5 12h7M12 12l7-8M12 12l7 8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>Kairo</strong>
+          <small>Planificador académico</small>
+        </span>
+      </a>
+
+      <button class="btn btn-primary btn-block" type="button" data-open-event>+ Nuevo evento</button>
+
+      <nav class="side-nav" aria-label="Vistas del horario">
+        <a class="is-active" href="#weekSection">
+          <span class="nav-icon" aria-hidden="true">▦</span>
+          Semana
+        </a>
+        <a href="#mobileAgenda">
+          <span class="nav-icon" aria-hidden="true">☰</span>
+          Agenda
+        </a>
+        <a href="#stats">
+          <span class="nav-icon" aria-hidden="true">◔</span>
+          Resumen
+        </a>
+      </nav>
+
+      <section class="side-section" aria-labelledby="coursesTitle">
+        <h2 id="coursesTitle">Mis materias</h2>
+        <ul class="course-list">
+          <li><span class="dot"></span>Cálculo III <small>4 cr</small></li>
+          <li><span class="dot dot-teal"></span>Bases de Datos <small>3 cr</small></li>
+          <li><span class="dot dot-rose"></span>Física II <small>4 cr</small></li>
+          <li><span class="dot dot-violet"></span>Programación II <small>3 cr</small></li>
+          <li><span class="dot dot-amber"></span>Inglés Técnico <small>1 cr</small></li>
+        </ul>
+      </section>
+
+      <section class="side-section" aria-labelledby="upcomingTitle">
+        <h2 id="upcomingTitle">Próximos</h2>
+        <ul class="upcoming">
+          <li>
+            <strong>Parcial de Bases de Datos</strong>
+            <span>mié 2 dic · 09:00</span>
+          </li>
+          <li>
+            <strong>Parcial de Cálculo III</strong>
+            <span>jue 3 dic · 07:00</span>
+          </li>
+          <li>
+            <strong>Entrega del proyecto de BD</strong>
+            <span>vie 4 dic · 14:00</span>
+          </li>
+        </ul>
+      </section>
+
+      <div class="profile">
+        <span class="avatar" aria-hidden="true">HB</span>
+        <span class="profile-copy">
+          <strong>Heyder Briceño</strong>
+          <span>Ingeniería · UNEFA</span>
+        </span>
+      </div>
+    </aside>
+
+    <button class="sidebar-backdrop" type="button" data-sidebar-backdrop aria-label="Cerrar menú"></button>
+
+    <div class="workspace">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" type="button" data-toggle-sidebar aria-label="Abrir menú"
+          aria-expanded="false">☰</button>
+
+        <div class="topbar-copy">
+          <p>Semestre 2026-II</p>
+          <h2>Horario semanal</h2>
+        </div>
+
+        <div class="date-nav" aria-label="Navegación por semanas">
+          <button type="button" data-prev-week aria-label="Semana anterior">‹</button>
+          <button class="date-label" type="button" data-today>30 nov – 6 dic 2026</button>
+          <button type="button" data-next-week aria-label="Semana siguiente">›</button>
+        </div>
+
+        <div class="topbar-actions">
+          <label class="search">
+            <span class="sr-only">Buscar en el horario</span>
+            <input id="search" type="search" placeholder="Buscar materia, aula o profesor" autocomplete="off" />
+          </label>
+          <span class="avatar" aria-hidden="true">HB</span>
+        </div>
+      </header>
+
+      <main class="page" id="main">
+        <section class="hero" aria-labelledby="heroTitle">
+          <div>
+            <p class="eyebrow">Semestre 2026-II · Caracas</p>
+            <h1 id="heroTitle">Tu semana, sin choques.</h1>
+            <p>
+              Revisa tus clases, detecta cruces antes de inscribir y lleva la semana completa a
+              Google Calendar, Apple Calendar u Outlook.
+            </p>
           </div>
-          <p id="form-error" class="error" role="alert"></p>
-        </form>
-      </section>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-open-event>Nuevo evento</button>
+            <button class="btn btn-ghost" type="button" data-export-ics>Exportar .ics</button>
+          </div>
+        </section>
 
-      <section aria-labelledby="list-title">
-        <h2 id="list-title">Tareas <span id="task-count" class="count"></span></h2>
-        <ul id="task-list" class="task-list"></ul>
-        <p id="empty-state" class="muted" hidden>Todavía no hay tareas.</p>
-      </section>
-    </main>
+        <section class="stats" id="stats" aria-label="Resumen del semestre">
+          <article class="stat">
+            <strong id="statCourses">5</strong>
+            <span>materias</span>
+          </article>
+          <article class="stat">
+            <strong id="statCredits">15</strong>
+            <span>créditos</span>
+          </article>
+          <article class="stat stat-alert">
+            <strong id="statConflicts">1</strong>
+            <span>choque por resolver</span>
+          </article>
+        </section>
 
-    <footer class="site-footer">
-      <p>Lenguaje de Programación · 2026</p>
-    </footer>
+        <section class="conflict-banner" id="conflictBanner" aria-labelledby="conflictTitle" hidden>
+          <div>
+            <span class="conflict-kicker" id="conflictTitle">Choque detectado</span>
+            <p id="conflictText"></p>
+          </div>
+          <button class="btn btn-conflict" type="button" id="conflictButton">Ver choque</button>
+        </section>
 
-    <script type="module" src="./main.ts"></script>
-  </body>
+        <section class="week-card" id="weekSection" aria-labelledby="weekTitle">
+          <div class="week-toolbar">
+            <div>
+              <p class="eyebrow">Tu semana</p>
+              <h2 id="weekTitle">30 nov – 6 dic 2026</h2>
+            </div>
+            <p class="week-count" id="weekCount" aria-live="polite"></p>
+          </div>
+
+          <div class="week-legend" aria-label="Leyenda de tipos de evento">
+            <span><i class="legend-dot" aria-hidden="true"></i>Clases</span>
+            <span><i class="legend-dot exam" aria-hidden="true"></i>Evaluaciones</span>
+            <span><i class="legend-dot delivery" aria-hidden="true"></i>Entregas</span>
+            <span><i class="legend-dot study" aria-hidden="true"></i>Estudio</span>
+          </div>
+
+          <div class="week-view" id="weekView" aria-label="Horario semanal"></div>
+          <div class="mobile-agenda" id="mobileAgenda" aria-label="Agenda de la semana"></div>
+
+          <p class="week-foot">
+            GMT-4 · Hora de Venezuela · Los choques se calculan comparando el inicio y el fin de
+            cada evento del mismo día.
+          </p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <dialog class="dialog" id="eventDialog" aria-labelledby="eventDialogTitle">
+    <form class="dialog-form" id="eventForm" novalidate>
+      <header class="dialog-head">
+        <div>
+          <p class="eyebrow">Nuevo evento</p>
+          <h2 id="eventDialogTitle">Agregar a tu semana</h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-dialog aria-label="Cerrar">×</button>
+      </header>
+
+      <label class="field">
+        Título
+        <input name="title" type="text" maxlength="80" required autocomplete="off"
+          placeholder="Ej. Repaso de Cálculo III" />
+      </label>
+
+      <label class="field">
+        Materia
+        <input name="course" type="text" maxlength="60" required autocomplete="off" placeholder="Ej. Cálculo III" />
+      </label>
+
+      <div class="form-row">
+        <label class="field">
+          Día
+          <select name="day" id="eventDay"></select>
+        </label>
+        <label class="field">
+          Tipo
+          <select name="kind">
+            <option value="class">Clase</option>
+            <option value="exam">Evaluación</option>
+            <option value="delivery">Entrega</option>
+            <option value="study">Estudio</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label class="field">
+          Inicio
+          <input name="start" type="time" value="07:00" required />
+        </label>
+        <label class="field">
+          Fin
+          <input name="end" type="time" value="09:00" required />
+        </label>
+      </div>
+
+      <div class="form-row">
+        <label class="field">
+          Aula
+          <input name="room" type="text" maxlength="40" autocomplete="off" placeholder="Ej. Aula 302" />
+        </label>
+        <label class="field">
+          Docente
+          <input name="teacher" type="text" maxlength="60" autocomplete="off" placeholder="Ej. Prof. Rivas" />
+        </label>
+      </div>
+
+      <p class="form-error" id="eventError" role="alert"></p>
+
+      <footer class="dialog-actions">
+        <button class="btn btn-ghost" type="button" data-close-dialog>Cancelar</button>
+        <button class="btn btn-primary" type="submit">Guardar evento</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="dialog" id="detailDialog" aria-labelledby="detailTitle">
+    <div class="dialog-body">
+      <header class="dialog-head">
+        <div>
+          <p class="detail-kicker" id="detailKicker">Clase</p>
+          <h2 class="detail-title" id="detailTitle"></h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-dialog aria-label="Cerrar detalle">×</button>
+      </header>
+
+      <dl class="detail-meta">
+        <div>
+          <dt>Fecha y hora</dt>
+          <dd id="detailWhen"></dd>
+        </div>
+        <div>
+          <dt>Lugar</dt>
+          <dd id="detailRoom"></dd>
+        </div>
+        <div>
+          <dt>Docente</dt>
+          <dd id="detailTeacher"></dd>
+        </div>
+        <div>
+          <dt>Materia</dt>
+          <dd id="detailCourse"></dd>
+        </div>
+      </dl>
+
+      <p class="conflict-box" id="detailConflict" hidden></p>
+
+      <footer class="dialog-actions">
+        <button class="btn btn-ghost" type="button" data-close-dialog>Cerrar</button>
+        <button class="btn btn-primary" type="button" data-export-one>Exportar este evento</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./main.ts"></script>
+</body>
+
 </html>
