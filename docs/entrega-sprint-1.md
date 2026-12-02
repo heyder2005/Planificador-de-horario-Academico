@@ -11,7 +11,7 @@ temporales ni de rutas de la computadora.
 | Release `v0.1.0` | <https://github.com/heyder2005/Planificador-de-horario-Academico/releases/tag/v0.1.0> |
 | Pull request principal | <https://github.com/heyder2005/Planificador-de-horario-Academico/pull/49> |
 | Aprobación del PRD | <https://github.com/heyder2005/Planificador-de-horario-Academico/issues/50> |
-| Video | Pendiente de grabar y subir |
+| Video | <https://drive.google.com/file/d/1D8rBRbBdGoIfL6dq2WWbyqg438zb0F5i/view?usp=drive_link> |
 
 ## Contenido
 
@@ -55,11 +55,11 @@ Abre <http://localhost:4173/html/> y prueba:
 - [x] Cero errores de consola.
 - [x] PR fusionado y `main` en verde.
 - [x] Release `v0.1.0` publicado.
-- [ ] Video de 2 minutos con voz propia.
+- [x] Video de 2 minutos con voz propia.
 - [ ] Enlaces publicados en Classroom.
 
 ## Video
 
-El video no se guarda en el repositorio porque pesa demasiado. Debe subirse a YouTube como
-**No listado** o a Google Drive con acceso por enlace, y después pegar la URL en el release y en
-Classroom.
+El video no se guarda en el repositorio porque pesa demasiado. Está publicado en Google Drive con
+acceso por enlace: <https://drive.google.com/file/d/1D8rBRbBdGoIfL6dq2WWbyqg438zb0F5i/view?usp=drive_link>.
+La misma URL debe pegarse en Classroom.
