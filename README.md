@@ -8,6 +8,8 @@ referencia en [`docs/ingenieria-inversa.md`](docs/ingenieria-inversa.md) y los r
 [`docs/PRD.md`](docs/PRD.md). La entrega completa, con enlaces y evidencias, está en
 [`docs/entrega-sprint-1.md`](docs/entrega-sprint-1.md). Para saber qué hace cada archivo y
 dónde cambiar cada parte, consulta el [`docs/mapa-de-archivos.md`](docs/mapa-de-archivos.md).
+Para aprender a programar con este proyecto, paso a paso, usa
+[`docs/aprende-a-programar.md`](docs/aprende-a-programar.md).
 
 
 Plantilla del proyecto de **Lenguaje de Programación · 2026**.
@@ -55,7 +57,7 @@ Si te falta alguno, sigue el tutorial `tutoriales/01-instalacion-entorno.md` del
    ```bash
    npm run dev
    ```
-   Abre **http://localhost:5173**. Deberías ver la lista de tareas de ejemplo.
+   Abre **http://localhost:5173**. Deberías ver la pantalla semanal de Kairo.
 9. **Comprueba que todo está sano:**
    ```bash
    npm run check
@@ -115,6 +117,7 @@ db/
 docs/                       PRD, ingeniería inversa, entrega, QA, releases, arquitectura y decisiones
 scripts/                    backlog del curso y el script que lo carga en GitHub
 src/                        SCREAMING ARCHITECTURE: una carpeta por funcionalidad del negocio
+  schedules/                producto: modelo, datos demo y vista semanal de Kairo
   tasks/                    funcionalidad de ejemplo: modelo, SQL, rutas, cliente y pantalla
   shared/                   lo técnico y reutilizable (config, db, logger, http-client, log)
     structures/             TUS estructuras de datos (E3). Trae una pila resuelta de ejemplo

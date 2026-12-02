@@ -126,6 +126,8 @@ index.html
 | `docs/lighthouse-clon.md` | Antes/después de accesibilidad y SEO |
 | `docs/entrega-sprint-1.md` | Índice de la entrega del Sprint 1 |
 | `docs/guion-video-sprint1.md` | Guion del video de 2 minutos |
+| `docs/aprende-a-programar.md` | Ruta de aprendizaje desde la terminal hasta PostgreSQL |
+| `docs/cuaderno.md` | Plantilla de notas, errores y autoevaluación |
 | `docs/arquitectura.md` | Reglas de screaming architecture |
 | `docs/qa/` | Scripts Playwright y sus fichas |
 | `README.md` | Entrada al repositorio |
