@@ -8,8 +8,6 @@ referencia en [`docs/ingenieria-inversa.md`](docs/ingenieria-inversa.md) y los r
 [`docs/PRD.md`](docs/PRD.md). La entrega completa, con enlaces y evidencias, está en
 [`docs/entrega-sprint-1.md`](docs/entrega-sprint-1.md). Para saber qué hace cada archivo y
 dónde cambiar cada parte, consulta el [`docs/mapa-de-archivos.md`](docs/mapa-de-archivos.md).
-Para aprender a programar con este proyecto, paso a paso, usa
-[`docs/aprende-a-programar.md`](docs/aprende-a-programar.md).
 
 
 Plantilla del proyecto de **Lenguaje de Programación · 2026**.
